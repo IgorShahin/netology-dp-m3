@@ -1,0 +1,1 @@
+rootProject.name = "netology-dp-m3"
